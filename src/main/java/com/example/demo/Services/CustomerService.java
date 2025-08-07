@@ -1,7 +1,6 @@
 package com.example.demo.Services;
 
 import com.example.demo.DTOs.CustomerDTO;
-import com.example.demo.models.Customer;
 
 import java.util.List;
 import java.util.Map;
